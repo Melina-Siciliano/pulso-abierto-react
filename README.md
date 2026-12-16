@@ -122,5 +122,3 @@ El proyecto utiliza integración con GitHub para mantener el despliegue actualiz
 
 La configuración actual del proyecto no requiere variables de entorno para su ejecución.
 
-
-
