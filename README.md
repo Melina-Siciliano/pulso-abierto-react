@@ -122,3 +122,12 @@ El proyecto utiliza integración con GitHub para mantener el despliegue actualiz
 
 La configuración actual del proyecto no requiere variables de entorno para su ejecución.
 
+## Verificación final 
+
+**Fecha de verificación:** 16/12/2026
+
+- [X] **Pruebas ejecutadas:** `npm run test`, 8 pruebas aprobadas en 3 archivos.
+- [X] **Análisis estático:** `npm run lint` finalizó sin errores.
+- [X] **Build generado correctamente:** `npm run build` finalizó sin errores y generó la carpeta `dist`.
+- [X] **Preview comprobado:** `npm run preview` en http://localhost:4173 , sin errores bloqueantes en la consola.
+- [X] **Despliegue realizado:** aplicación publicada y funcionando en https://pulso-abierto-react.vercel.app .
