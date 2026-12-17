@@ -4,7 +4,7 @@ Aplicación web desarrollada con React, TypeScript y Vite para consultar cotizac
 
 La aplicación permite consultar Bitcoin, Ethereum y Solana mediante la API de CoinGecko.
 
-**Aplicación publicada:** https://pulso-abierto-react.vercel.app
+**Aplicación publicada:** https://pulso-abierto-react-omega.vercel.app
 
 ## Tecnologías utilizadas
 
@@ -28,7 +28,7 @@ La aplicación permite consultar Bitcoin, Ethereum y Solana mediante la API de C
 Clonar el repositorio:
 
 ```bash
-git clone https://github.com/locodkno78/pulso-abierto-react.git
+git clone https://github.com/Melina-Siciliano/pulso-abierto-react.git
 ```
 
 Ingresar a la carpeta del proyecto: 
@@ -114,7 +114,7 @@ Luego de la modificación se verificó que el proyecto compilara correctamente y
 
 La aplicación está publicada en Vercel:
 
-**https://pulso-abierto-react.vercel.app**
+**https://pulso-abierto-react-omega.vercel.app**
 
 El proyecto utiliza integración con GitHub para mantener el despliegue actualizado a partir de los cambios enviados al repositorio.
 
@@ -130,4 +130,4 @@ La configuración actual del proyecto no requiere variables de entorno para su e
 - [X] **Análisis estático:** `npm run lint` finalizó sin errores.
 - [X] **Build generado correctamente:** `npm run build` finalizó sin errores y generó la carpeta `dist`.
 - [X] **Preview comprobado:** `npm run preview` en http://localhost:4173 , sin errores bloqueantes en la consola.
-- [X] **Despliegue realizado:** aplicación publicada y funcionando en https://pulso-abierto-react.vercel.app .
+- [X] **Despliegue realizado:** aplicación publicada y funcionando en https://pulso-abierto-react-omega.vercel.app .
